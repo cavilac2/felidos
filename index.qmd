@@ -2,6 +2,7 @@
 title: "Distribución de félidos en Costa Rica"
 author: "Carlos Ávila"
 format: html
+theme: cerulean
 ---
 
 ```{r}
